@@ -1,0 +1,11 @@
+{
+  "subdomain": "hunrutech",
+  "domain": "thedev.me",
+  "email_or_discord": "hzenru@gmail.com",
+  "github_username": "HUNRUTECHNOLOGIES",
+  "description": "Personal website",
+  "records": {
+    "CNAME": ["hunrutechnologies.github.io"]
+  },
+  "proxied": false
+}
